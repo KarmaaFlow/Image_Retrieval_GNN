@@ -1,0 +1,35 @@
+# Core Python libraries
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+tqdm
+networkx
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# Image processing
+Pillow
+opencv-python
+
+# Graph and GNN utilities
+torch-geometric
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+
+# Utilities
+pyyaml
+h5py
+
+# Optional but useful for visualization
+seaborn
+plotly
+
+# For reproducibility / system
+joblib
