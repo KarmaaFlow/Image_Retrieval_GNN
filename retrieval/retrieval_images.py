@@ -51,4 +51,4 @@ def retrieve_by_path(query_path, topk=5):
 
 if __name__ == "__main__":
     # quick demo: change query index
-    retrieve_by_index(query_idx=15, topk=6)
+    retrieve_by_index(query_idx=2, topk=6)
